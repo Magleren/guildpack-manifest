@@ -44,16 +44,15 @@
     {
       "id": "pricelog",
       "name": "PriceLog",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "gameVersion": "1.60.1",
-      "download": "https://github.com/Magleren/guildpack-manifest/releases/download/pricelog-v0.5.2/PriceLog-0.5.2.zip",
-      "sha256": "5ca3e438e7e314d5bcf3aefc347255100628d71e6c3d6a0d9a152097997bd234",
+      "download": "https://github.com/Magleren/guildpack-manifest/releases/download/pricelog-v0.5.3/PriceLog-0.5.3.zip",
+      "sha256": "5b69093802952be9f6452b612ec5a36b1c5f1a2502839e5d302658ca47a335a6",
       "folders": [
-        "PriceLog",
-        "PriceLog_Recipes"
+        "PriceLog"
       ],
       "dependencies": [],
-      "changelog": "Leveler: the Profit tab has an Unlearned checkbox that also lists recipes you haven't learned, with where to learn them and what it costs."
+      "changelog": "Fixes 'PriceLog_AH has been blocked' when using an item from the bags after they were full (the bags no longer open by themselves). Full bags never suggest your class's spell reagents (Light Feather for mages and priests, Shiny Fish Scales for shamans, ...). The price graph joins gaps of up to 3 days."
     }
   ],
   "app": {
