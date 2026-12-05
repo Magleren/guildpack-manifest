@@ -56,9 +56,9 @@
     }
   ],
   "app": {
-    "version": "1.0.2",
-    "download": "https://github.com/Magleren/guildpack-manifest/releases/download/guildpack-v1.0.2/Guildpack-1.0.2.exe",
-    "sha256": "4ac0d4ea4784a01a38c33d376135344d317e3e8986a1120a844649a510743b59",
-    "changelog": "Add CurseForge addon: paste an addon's link from curseforge.com to install it and keep it updated. Remove from list stops updating one."
+    "version": "1.0.3",
+    "download": "https://github.com/Magleren/guildpack-manifest/releases/download/guildpack-v1.0.3/Guildpack-1.0.3.exe",
+    "sha256": "b500fcbad71537f46cba67eac6e4127e6a8eb3b34c115b9ba7ee9bee58935645",
+    "changelog": "CurseForge downloads work again for new files (file ids past 10,000,000 gave HTTP 403)."
   }
 }
