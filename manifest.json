@@ -56,9 +56,9 @@
     }
   ],
   "app": {
-    "version": "1.0.3",
-    "download": "https://github.com/Magleren/guildpack-manifest/releases/download/guildpack-v1.0.3/Guildpack-1.0.3.exe",
-    "sha256": "b500fcbad71537f46cba67eac6e4127e6a8eb3b34c115b9ba7ee9bee58935645",
-    "changelog": "CurseForge downloads work again for new files (file ids past 10,000,000 gave HTTP 403)."
+    "version": "1.0.4",
+    "download": "https://github.com/Magleren/guildpack-manifest/releases/download/guildpack-v1.0.4/Guildpack-1.0.4.exe",
+    "sha256": "8c2ad0ff682aa689ff2ebc4d179d38adbf38ca8037209ff0cad2ed7e5aa34d92",
+    "changelog": "Add GitHub addon: install addons released on GitHub (such as Deadly Boss Mods' core, which CurseForge's list no longer offers for Forever)."
   }
 }
